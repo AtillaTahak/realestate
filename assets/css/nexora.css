@@ -1,0 +1,74 @@
+:root{--nx-navy:#003da5;--nx-red:#e11b22;--nx-ink:#17243a;--nx-muted:#667085;--nx-line:#e6eaf0;--nx-soft:#f5f7fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--nx-ink);font:16px/1.65 Inter,Arial,sans-serif;background:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.nx-wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.nx-top{background:var(--nx-navy);color:#fff;font-size:12px}
+.nx-top .nx-wrap{display:flex;justify-content:space-between;padding:7px 0}
+.nx-header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 18px #17243a12}
+.nx-nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nx-brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.nx-mark{background:var(--nx-navy);color:white;font-size:20px;line-height:1;font-weight:900;letter-spacing:-1px;padding:8px 7px;border-bottom:4px solid var(--nx-red)}
+.nx-brand-name{font-size:13px;font-weight:850;letter-spacing:.1em;line-height:1.2}
+.nx-brand-name small{display:block;color:var(--nx-muted);font-size:9px;letter-spacing:.13em;margin-top:4px}
+.nx-links{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:700}
+.nx-links a:hover{color:var(--nx-red)}
+.nx-menu{display:none;background:none;border:0;color:var(--nx-navy);font-size:26px}
+.nx-btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;border:0;border-radius:4px;padding:11px 17px;background:var(--nx-red);color:#fff!important;font-size:14px;font-weight:750;cursor:pointer}
+.nx-btn:hover{background:#bd1019}
+.nx-btn.nx-blue{background:var(--nx-navy)}
+.nx-hero{position:relative;background:linear-gradient(90deg,#081a37d9,#081a3766),url("../images/bg/6.jpg") center/cover;color:#fff;padding:64px 0}
+.nx-hero h1{font-size:clamp(34px,4.2vw,52px);line-height:1.1;margin:7px 0 12px;letter-spacing:-.03em}
+.nx-hero p{margin:0;color:#e3eaf5}
+.nx-kicker{display:inline-block;color:var(--nx-red);font-size:11px;letter-spacing:.15em;font-weight:850;text-transform:uppercase}
+.nx-hero .nx-kicker{color:#ffd9db}
+.nx-main{padding:48px 0 74px}
+.nx-breadcrumb{font-size:12px;color:var(--nx-muted);margin-bottom:20px}
+.nx-breadcrumb a{color:var(--nx-navy)}
+.nx-title{margin:6px 0 8px;font-size:clamp(28px,3vw,38px);line-height:1.2;letter-spacing:-.03em}
+.nx-lead{color:var(--nx-muted);max-width:700px;margin:0 0 28px}
+.nx-filter{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:12px;align-items:end;background:#fff;border:1px solid var(--nx-line);padding:17px;border-radius:6px;margin:25px 0}
+.nx-filter label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}
+.nx-filter select,.nx-filter input,.nx-form input,.nx-form textarea,.nx-form select{width:100%;border:1px solid var(--nx-line);border-radius:4px;padding:11px 12px;background:#fff;color:var(--nx-ink)}
+.nx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nx-card{border:1px solid var(--nx-line);border-radius:6px;overflow:hidden;background:white}
+.nx-card:hover{box-shadow:0 14px 32px #17243a16;transform:translateY(-2px)}
+.nx-card,.nx-card img{transition:.2s}
+.nx-card>img{display:block;width:100%;height:220px;object-fit:cover}
+.nx-card-body{padding:17px}
+.nx-tag{display:inline-block;background:var(--nx-red);color:#fff;padding:3px 8px;border-radius:3px;font-size:10px;font-weight:800}
+.nx-muted{font-size:12px;color:var(--nx-muted)}
+.nx-card h3{margin:7px 0 10px;font-size:18px;line-height:1.35}
+.nx-data{display:flex;gap:13px;flex-wrap:wrap;border-top:1px solid var(--nx-line);padding-top:12px;color:var(--nx-muted);font-size:12px}
+.nx-data i{color:var(--nx-navy)}
+.nx-price{font-size:18px;color:var(--nx-navy);font-weight:850}
+.nx-row{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:14px}
+.nx-map{display:none;position:relative;height:270px;overflow:hidden;border-radius:6px;margin-top:20px;background:#e6edf4}
+.nx-map.open{display:block}
+.nx-map img{width:100%;height:100%;object-fit:cover;opacity:.7}
+.nx-pin{position:absolute;background:var(--nx-red);color:white;border:2px solid white;padding:4px 9px;border-radius:22px;font-size:11px;font-weight:bold}
+.nx-two-col{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.nx-photo{width:100%;height:350px;object-fit:cover;border-radius:6px}
+.nx-panel{border:1px solid var(--nx-line);border-radius:6px;padding:22px;background:#fff}
+.nx-points{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;list-style:none;padding:0}
+.nx-points li{padding:10px;background:var(--nx-soft);font-size:14px}
+.nx-points i{color:var(--nx-red);margin-right:5px}
+.nx-agent-photo{width:100%;height:260px;object-fit:cover}
+.nx-contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}
+.nx-contact-item{padding:15px 0;border-bottom:1px solid var(--nx-line)}
+.nx-contact-item i{color:var(--nx-red);font-size:20px;margin-right:8px}
+.nx-form{display:grid;gap:14px}
+.nx-form label{font-size:13px;font-weight:750}
+.nx-form textarea{min-height:120px;resize:vertical}
+.nx-band{background:var(--nx-soft);padding:44px 0}
+.nx-footer{background:#111c30;color:#d4dceb;padding:45px 0 18px}
+.nx-footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.nx-footer h3{margin:0 0 10px;color:#fff;font-size:15px}
+.nx-footer p,.nx-footer a{font-size:13px;color:#c3cede}
+.nx-footer-links{display:grid;gap:7px}
+.nx-copy{border-top:1px solid #ffffff22;margin-top:30px;padding-top:14px;color:#aab7ca;font-size:11px}
+.nx-hidden{display:none!important}
+@media(max-width:850px){.nx-links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 22px;box-shadow:0 10px 20px #14233b1c;flex-direction:column;align-items:flex-start}.nx-links.open{display:flex}.nx-menu{display:block}.nx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nx-filter{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.nx-wrap{width:calc(100% - 28px)}.nx-top{font-size:10px}.nx-nav{min-height:68px;gap:8px}.nx-links{top:68px}.nx-brand-name{font-size:11px}.nx-mark{font-size:17px;padding:7px 5px}.nx-grid,.nx-two-col,.nx-contact-grid,.nx-footer-grid{grid-template-columns:1fr}.nx-filter{grid-template-columns:1fr}.nx-card>img{height:230px}.nx-photo{height:260px}.nx-hero{padding:48px 0}}

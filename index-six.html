@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="RE/MAX Nexora ile Malatya Yeşilyurt'ta satılık ve kiralık gayrimenkulleri keşfedin.">
+    <title>RE/MAX Nexora | Malatya'da Gayrimenkulün Yeni Adresi</title>
+    <link rel="stylesheet" href="assets/libs/remixicon/fonts/remixicon.css">
+    <style>
+        :root{--navy:#003da5;--red:#e11b22;--ink:#17243a;--muted:#667085;--line:#e6eaf0;--soft:#f5f7fb}
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{margin:0;color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif}
+        a{color:inherit;text-decoration:none}
+        button,input,select{font:inherit}
+        .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+        .topbar{background:var(--navy);color:#fff;font-size:13px}
+        .topbar .wrap{display:flex;justify-content:space-between;padding:8px 0}
+        header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 18px #17243a12}
+        .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+        .brand{display:flex;align-items:center;gap:11px;white-space:nowrap}
+        .brand-mark{background:var(--navy);color:#fff;font-weight:900;letter-spacing:-1.5px;padding:5px 8px;border-bottom:4px solid var(--red);font-size:21px}
+        .brand-name{font-size:14px;line-height:1.15;font-weight:800;letter-spacing:.08em}
+        .brand-name small{display:block;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.16em;margin-top:5px}
+        .nav-links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:650}
+        .nav-links a:hover{color:var(--red)}
+        .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:4px;padding:12px 19px;background:var(--red);color:white;font-weight:750;cursor:pointer;transition:.2s}
+        .nav-cta:hover,.button:hover{background:#bd1019;color:#fff;transform:translateY(-1px)}
+        .menu-toggle{display:none;background:none;border:0;color:var(--navy);font-size:28px}
+        .hero{position:relative;min-height:570px;display:flex;align-items:center;background:linear-gradient(90deg,#081a37dc 0%,#081a378a 54%,#081a3720 100%),url("assets/images/hero.jpg") center 48%/cover;color:#fff}
+        .hero-copy{max-width:670px;padding:90px 0 135px}
+        .eyebrow{display:inline-block;color:var(--red);font-size:12px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+        .hero .eyebrow{color:#fff;border-left:3px solid var(--red);padding-left:12px}
+        h1{font-size:clamp(38px,5.3vw,64px);line-height:1.08;letter-spacing:-.04em;margin:19px 0}
+        .hero-copy>p{max-width:540px;color:#e3eaf5;font-size:18px;margin:0}
+        .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+        .hero-actions a{padding:13px 20px}
+        .hero-actions .outline{background:transparent;border:1px solid #ffffff9e}
+        .hero-actions .outline:hover{background:#fff;color:var(--navy)}
+        .search-box{position:relative;margin-top:-67px;z-index:2;background:#fff;box-shadow:0 18px 55px #14233b1c;border-radius:8px;padding:21px}
+        .search-tabs{display:flex;gap:8px;margin-bottom:16px}
+        .search-tabs a{font-size:13px;font-weight:750;padding:8px 16px;border-radius:4px;color:var(--navy);background:#eff3fa}
+        .search-tabs a.active{background:var(--navy);color:#fff}
+        .search-fields{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:12px;align-items:end}
+        .field label{display:block;font-size:12px;font-weight:750;margin:0 0 7px}
+        .field select,.field input{width:100%;height:48px;border:1px solid var(--line);border-radius:4px;padding:0 12px;color:var(--ink);background:#fff}
+        .search-fields .button{height:48px;padding-inline:24px}
+        section{padding:88px 0}
+        .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+        .section-head h2,.split h2{font-size:clamp(28px,3vw,38px);line-height:1.15;letter-spacing:-.03em;margin:8px 0 0}
+        .section-head p{margin:0;color:var(--muted);max-width:450px}
+        .text-link{color:var(--navy);font-weight:750;white-space:nowrap}
+        .text-link i{color:var(--red);margin-left:4px}
+        .listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+        .listing{overflow:hidden;border:1px solid var(--line);border-radius:7px;background:#fff;transition:.2s}
+        .listing:hover{transform:translateY(-4px);box-shadow:0 16px 38px #13274816}
+        .listing[hidden]{display:none}
+        .listing-image{height:220px;position:relative;overflow:hidden}
+        .listing-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+        .listing:hover .listing-image img{transform:scale(1.04)}
+        .tag{position:absolute;top:14px;left:14px;border-radius:3px;background:var(--red);padding:5px 9px;color:#fff;font-size:11px;font-weight:800}
+        .listing-body{padding:18px}
+        .listing-location{font-size:12px;color:var(--muted)}
+        .listing h3{margin:6px 0 12px;font-size:18px;line-height:1.35}
+        .listing-meta{display:flex;gap:14px;color:var(--muted);font-size:13px;padding:12px 0;border-top:1px solid var(--line)}
+        .listing-meta i{color:var(--navy);margin-right:4px}
+        .listing-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:12px}
+        .price{color:var(--navy);font-weight:850;font-size:18px}
+        .detail-link{font-size:13px;font-weight:750;color:var(--red)}
+        .map-wrap{margin-top:28px;display:none;position:relative;border-radius:7px;overflow:hidden;height:290px;background:#e8eef5}
+        .map-wrap.open{display:block}
+        .map-wrap img{height:100%;width:100%;object-fit:cover;opacity:.72}
+        .map-pin{position:absolute;background:var(--red);color:white;border:2px solid white;border-radius:20px;padding:5px 10px;font-size:12px;font-weight:800;box-shadow:0 3px 12px #17243a30}
+        .map-pin.one{top:29%;left:44%}.map-pin.two{top:57%;left:62%}.map-pin.three{top:39%;left:75%}
+        .map-toolbar{display:flex;justify-content:flex-end;margin-top:18px}
+        .button-secondary{background:var(--navy)}
+        .button-secondary:hover{background:#002c79}
+        .split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+        .split-image{height:390px;border-radius:7px;overflow:hidden}
+        .split-image img{width:100%;height:100%;object-fit:cover}
+        .split p{color:var(--muted);margin:18px 0}
+        .values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+        .value{padding:16px;background:var(--soft);border-left:3px solid var(--red);font-weight:750}
+        .value i{display:block;color:var(--navy);font-size:22px;margin-bottom:7px}
+        .team-section{background:var(--soft)}
+        .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+        .agent{background:#fff;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+        .agent img{display:block;width:100%;height:255px;object-fit:cover}
+        .agent-body{padding:18px}
+        .agent h3{margin:0 0 3px;font-size:18px}
+        .agent p{margin:0 0 13px;color:var(--muted);font-size:13px}
+        .agent a{font-weight:750;color:var(--navy);font-size:13px}
+        .guide{background:var(--navy);color:#fff}
+        .guide .split{grid-template-columns:1.2fr .8fr}
+        .guide .eyebrow{color:#ffb1b5}
+        .guide p{color:#d8e3f7}
+        .guide-card{padding:27px;border:1px solid #ffffff42;border-radius:7px;background:#ffffff0b}
+        .guide-card h3{margin:0 0 13px;font-size:21px}
+        .guide-card ul{list-style:none;padding:0;margin:0}
+        .guide-card li{padding:9px 0;border-bottom:1px solid #ffffff24}
+        .guide-card li:last-child{border:0}
+        .guide-card i{color:#ff7277;margin-right:8px}
+        .content-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+        .content-card{padding:22px;border:1px solid var(--line);border-radius:7px}
+        .content-card i{font-size:25px;color:var(--red)}
+        .content-card h3{font-size:17px;margin:12px 0 6px}
+        .content-card p{color:var(--muted);font-size:14px;margin:0}
+        .contact-band{background:#f8f2f2;padding:52px 0}
+        .contact-row{display:flex;justify-content:space-between;align-items:center;gap:30px}
+        .contact-row h2{font-size:28px;margin:0 0 6px}
+        .contact-row p{margin:0;color:var(--muted)}
+        footer{background:#111c30;color:#d4dceb;padding:55px 0 22px}
+        .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+        footer h3{color:#fff;font-size:16px;margin:0 0 14px}
+        footer p,footer a{color:#c3cede;font-size:14px}
+        footer .footer-links{display:grid;gap:8px}
+        .footer-brand{margin-bottom:17px}
+        .copyright{border-top:1px solid #ffffff22;margin-top:38px;padding-top:18px;font-size:12px;color:#aab7ca}
+        @media(max-width:850px){
+            .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px;box-shadow:0 12px 20px #14233b1c;flex-direction:column;align-items:stretch}
+            .nav-links.open{display:flex}.menu-toggle{display:block}.nav-cta{margin-left:auto}
+            .search-fields{grid-template-columns:repeat(2,1fr)}
+            .listing-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
+            .split{gap:30px}.split-image{height:320px}
+        }
+        @media(max-width:580px){
+            .wrap{width:min(100% - 28px,1160px)}.topbar .wrap{font-size:11px}
+            .nav{height:68px;gap:9px}.brand-name{font-size:12px}.brand-mark{font-size:18px;padding:4px 6px}
+            .nav-cta{padding:9px 11px;font-size:12px}.nav-links{top:68px}
+            .hero{min-height:540px}.hero-copy{padding:65px 0 105px}.hero-copy>p{font-size:16px}
+            .search-box{margin-top:-55px;padding:16px}.search-fields{grid-template-columns:1fr}
+            section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:12px}
+            .section-head .text-link{display:inline-block;margin-top:14px}
+            .listing-grid,.team-grid,.content-grid{grid-template-columns:1fr}
+            .listing-image{height:235px}.split,.guide .split{grid-template-columns:1fr}
+            .split-image{height:270px;order:-1}.values{grid-template-columns:1fr}
+            .contact-row{display:block}.contact-row .button{margin-top:20px}
+            .footer-grid{grid-template-columns:1fr;gap:26px}
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar"><div class="wrap"><span>Malatya · Yeşilyurt</span><span><a href="mailto:info@remaxnexora.com.tr">info@remaxnexora.com.tr</a> &nbsp; · &nbsp; Gayrimenkulde güven, yerelde uzmanlık</span></div></div>
+    <header>
+        <div class="wrap nav">
+            <a class="brand" href="index-six.html" aria-label="RE/MAX Nexora ana sayfa"><span class="brand-mark">RE/MAX</span><span class="brand-name">NEXORA<small>MALATYA · YEŞİLYURT</small></span></a>
+            <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false"><i class="ri-menu-line"></i></button>
+            <nav class="nav-links" aria-label="Ana gezinme">
+                <a href="#portfoyler">Portföyler</a><a href="#danismanlar">Danışmanlar</a><a href="#bolge">Bölge Rehberi</a><a href="#icerik">MyRE/MAX</a><a href="aboutus.html">Hakkımızda</a><a href="contact.html">İletişim</a>
+            </nav>
+            <a class="nav-cta" href="https://aday.remax.com.tr/qr?ref_office=XvHFRZ" target="_blank" rel="noopener">Ekibimize Katılın</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap"><div class="hero-copy">
+                <span class="eyebrow">Malatya'da yeni bir başlangıç</span>
+                <h1>Hayalinizdeki yaşam,<br>doğru adreste başlar.</h1>
+                <p>Yeşilyurt'u tanıyan danışmanlarımızla evinizi bulun, satın, kiraya verin. Her adımda yanınızdayız.</p>
+                <div class="hero-actions">
+                    <a class="button" href="contact.html?islem=satis"><i class="ri-home-4-line"></i> Satmak</a>
+                    <a class="button outline" href="contact.html?islem=kiralama"><i class="ri-key-2-line"></i> Kiraya Vermek</a>
+                    <a class="button outline" href="#portfoyler"><i class="ri-search-line"></i> Satın Almak</a>
+                </div>
+            </div></div>
+        </section>
+
+        <div class="wrap">
+            <form class="search-box" id="property-search">
+                <div class="search-tabs" aria-label="İşlem türü">
+                    <a class="active" href="#portfoyler" data-action="satilik">Satılık</a>
+                    <a href="#portfoyler" data-action="kiralik">Kiralık</a>
+                </div>
+                <div class="search-fields">
+                    <div class="field"><label for="location">Lokasyon</label><select id="location"><option value="">Tüm Malatya</option><option>Yeşilyurt</option><option>Bostanbaşı</option><option>Çilesiz</option><option>Gündüzbey</option></select></div>
+                    <div class="field"><label for="category">Kategori</label><select id="category"><option value="">Tüm kategoriler</option><option value="daire">Daire</option><option value="villa">Villa</option><option value="arsa">Arsa</option></select></div>
+                    <div class="field"><label for="price">Fiyat aralığı</label><select id="price"><option value="">Tüm fiyatlar</option><option value="0-3000000">3.000.000 TL'ye kadar</option><option value="3000000-6000000">3.000.000 – 6.000.000 TL</option><option value="6000000-999999999">6.000.000 TL üzeri</option></select></div>
+                    <button class="button" type="submit"><i class="ri-search-line"></i> Portföy Ara</button>
+                </div>
+            </form>
+        </div>
+
+        <section id="portfoyler">
+            <div class="wrap">
+                <div class="section-head"><div><span class="eyebrow">Özenle seçilmiş portföyler</span><h2>Size uygun evi keşfedin</h2></div><div><p>Yeşilyurt'un öne çıkan konumlarında satılık ve kiralık seçenekler.</p><a class="text-link" href="grid.html">Tüm portföyler <i class="ri-arrow-right-line"></i></a></div></div>
+                <div class="listing-grid" id="listing-grid">
+                    <article class="listing" data-location="Bostanbaşı" data-category="daire" data-price="4850000" data-action="satilik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/1.jpg" alt="Bostanbaşı'nda modern daire"><span class="tag">SATILIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Bostanbaşı</div><h3>Geniş balkonlu, aydınlık 3+1 daire</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 165 m²</span><span><i class="ri-hotel-bed-line"></i> 3+1</span><span><i class="ri-building-line"></i> 5. kat</span></div><div class="listing-bottom"><span class="price">4.850.000 TL</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                    <article class="listing" data-location="Çilesiz" data-category="daire" data-price="3200000" data-action="satilik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/2.jpg" alt="Çilesiz'de satılık daire"><span class="tag">SATILIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Çilesiz</div><h3>Yeni binada ferah 2+1 aile dairesi</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 125 m²</span><span><i class="ri-hotel-bed-line"></i> 2+1</span><span><i class="ri-building-line"></i> 3. kat</span></div><div class="listing-bottom"><span class="price">3.200.000 TL</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                    <article class="listing" data-location="Gündüzbey" data-category="villa" data-price="7800000" data-action="satilik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/3.jpg" alt="Gündüzbey'de bahçeli müstakil ev"><span class="tag">SATILIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Gündüzbey</div><h3>Bahçeli müstakil yaşam için özel villa</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 240 m²</span><span><i class="ri-hotel-bed-line"></i> 4+1</span><span><i class="ri-landscape-line"></i> Bahçeli</span></div><div class="listing-bottom"><span class="price">7.800.000 TL</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                    <article class="listing" data-location="Yeşilyurt" data-category="arsa" data-price="2600000" data-action="satilik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/land.jpg" alt="Yeşilyurt'ta imarlı arsa"><span class="tag">SATILIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Yakınca</div><h3>Gelişen bölgede yatırım fırsatı imarlı arsa</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 420 m²</span><span><i class="ri-map-pin-line"></i> Konut imarlı</span></div><div class="listing-bottom"><span class="price">2.600.000 TL</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                    <article class="listing" data-location="Bostanbaşı" data-category="daire" data-price="18500" data-action="kiralik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/4.jpg" alt="Bostanbaşı'nda kiralık daire"><span class="tag">KİRALIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Bostanbaşı</div><h3>Taşınmaya hazır, kullanışlı 2+1 daire</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 115 m²</span><span><i class="ri-hotel-bed-line"></i> 2+1</span><span><i class="ri-building-line"></i> 2. kat</span></div><div class="listing-bottom"><span class="price">18.500 TL / ay</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                    <article class="listing" data-location="Çilesiz" data-category="daire" data-price="23500" data-action="kiralik">
+                        <a href="property-detail.html"><div class="listing-image"><img src="assets/images/property/5.jpg" alt="Çilesiz'de kiralık daire"><span class="tag">KİRALIK</span></div></a>
+                        <div class="listing-body"><div class="listing-location">Yeşilyurt / Çilesiz</div><h3>Gün ışığı alan geniş 3+1 kiralık daire</h3><div class="listing-meta"><span><i class="ri-ruler-line"></i> 150 m²</span><span><i class="ri-hotel-bed-line"></i> 3+1</span><span><i class="ri-building-line"></i> 4. kat</span></div><div class="listing-bottom"><span class="price">23.500 TL / ay</span><a class="detail-link" href="property-detail.html">İncele <i class="ri-arrow-right-line"></i></a></div></div>
+                    </article>
+                </div>
+                <p id="no-results" hidden style="padding:24px;text-align:center;color:var(--muted)">Aramanıza uygun portföy bulunamadı. Filtrelerinizi değiştirip tekrar deneyin.</p>
+                <div class="map-toolbar"><button class="button button-secondary" id="map-toggle" type="button" aria-expanded="false"><i class="ri-map-2-line"></i> Haritada Gör</button></div>
+                <div class="map-wrap" id="map-preview" aria-label="Yeşilyurt portföy konumları"><img src="assets/images/map.png" alt=""><span class="map-pin one">Bostanbaşı</span><span class="map-pin two">Çilesiz</span><span class="map-pin three">Gündüzbey</span></div>
+            </div>
+        </section>
+
+        <section style="background:var(--soft)">
+            <div class="wrap split">
+                <div class="split-image"><img src="assets/images/about.jpg" alt="Modern konut mimarisi"></div>
+                <div><span class="eyebrow">RE/MAX Nexora</span><h2>Yerel uzmanlık, dünya çapında deneyim.</h2><p>Gayrimenkul kararlarının ne kadar önemli olduğunu biliyoruz. Malatya ve Yeşilyurt'u yakından tanıyan ekibimiz, ihtiyaçlarınızı dinler; alım, satım ve kiralama sürecinizi şeffaf ve güvenle yönetir.</p><div class="values"><div class="value"><i class="ri-map-pin-line"></i>Yerel uzmanlık</div><div class="value"><i class="ri-shield-check-line"></i>Güvenilir danışmanlık</div><div class="value"><i class="ri-chat-3-line"></i>Şeffaf iletişim</div></div><a class="button" style="margin-top:24px" href="aboutus.html">Ofisimizi tanıyın</a></div>
+            </div>
+        </section>
+
+        <section class="team-section" id="danismanlar">
+            <div class="wrap">
+                <div class="section-head"><div><span class="eyebrow">Yanınızda uzman ekip</span><h2>Danışmanlarımızla tanışın</h2></div><div><p>Size en uygun gayrimenkul için deneyimli ekibimizle iletişime geçin.</p><a class="text-link" href="agents.html">Tüm danışmanlar <i class="ri-arrow-right-line"></i></a></div></div>
+                <div class="team-grid">
+                    <article class="agent"><img src="assets/images/client/02.jpg" alt="Belma Yılmaz, gayrimenkul danışmanı"><div class="agent-body"><h3>Belma Yılmaz</h3><p>Gayrimenkul Danışmanı · Konut</p><a href="agent-profile.html">Danışman profilini görüntüle <i class="ri-arrow-right-line"></i></a></div></article>
+                    <article class="agent"><img src="assets/images/client/03.jpg" alt="Mert Demir, gayrimenkul danışmanı"><div class="agent-body"><h3>Mert Demir</h3><p>Gayrimenkul Danışmanı · Yatırım</p><a href="agent-profile-mert.html">Danışman profilini görüntüle <i class="ri-arrow-right-line"></i></a></div></article>
+                    <article class="agent"><img src="assets/images/client/05.jpg" alt="Elif Kaya, gayrimenkul danışmanı"><div class="agent-body"><h3>Elif Kaya</h3><p>Gayrimenkul Danışmanı · Kiralama</p><a href="agent-profile-elif.html">Danışman profilini görüntüle <i class="ri-arrow-right-line"></i></a></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="guide" id="bolge">
+            <div class="wrap split">
+                <div><span class="eyebrow">Yaşamak için doğru yeri seçin</span><h2>Malatya / Yeşilyurt<br>Bölge Rehberi</h2><p>Mahalleleri, ulaşımı ve günlük yaşamı birlikte keşfedin. Yeşilyurt'ta size uygun semti bulmanız için yerel ekibimizden ipuçları.</p><a class="button" href="aboutus.html#bolge" style="background:#fff;color:var(--navy)">Bölgeyi keşfedin <i class="ri-arrow-right-line"></i></a></div>
+                <div class="guide-card"><h3>Yeşilyurt'ta yaşam</h3><ul><li><i class="ri-check-line"></i>Bostanbaşı ve Çilesiz'de modern konut seçenekleri</li><li><i class="ri-check-line"></i>Şehir merkezine ve günlük ihtiyaçlara kolay erişim</li><li><i class="ri-check-line"></i>Gündüzbey ve çevresinde sakin yaşam alternatifleri</li><li><i class="ri-check-line"></i>Mahalleye göre değişen yatırım fırsatları</li></ul></div>
+            </div>
+        </section>
+
+        <section id="icerik">
+            <div class="wrap">
+                <div class="section-head"><div><span class="eyebrow">MyRE/MAX İçerik Merkezi</span><h2>Karar verirken yanınızdayız</h2></div><p>Alım ve satım sürecinizin her aşamasında kullanabileceğiniz pratik kaynaklar.</p></div>
+                <div class="content-grid">
+                    <article class="content-card"><i class="ri-book-open-line"></i><h3>Alıcı / Satıcı Rehberleri</h3><p>Gayrimenkul alım ve satım sürecindeki adımları kolayca öğrenin.</p></article>
+                    <article class="content-card"><i class="ri-checkbox-multiple-line"></i><h3>Kontrol Listeleri</h3><p>Görüntüleme, evrak ve taşınma hazırlıklarınızı planlayın.</p></article>
+                    <article class="content-card"><i class="ri-video-line"></i><h3>Video İçerikler</h3><p>Merak ettiğiniz konularda kısa ve anlaşılır videoları keşfedin.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-band">
+            <div class="wrap contact-row"><div><h2>Gayrimenkul yolculuğunuza birlikte başlayalım.</h2><p>Bize ulaşın; ihtiyacınızı konuşup size uygun adımları planlayalım.</p></div><a class="button" href="contact.html">Danışmanla görüşün <i class="ri-arrow-right-line"></i></a></div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap"><div class="footer-grid">
+            <div><div class="brand footer-brand"><span class="brand-mark">RE/MAX</span><span class="brand-name" style="color:#fff">NEXORA<small style="color:#c3cede">MALATYA · YEŞİLYURT</small></span></div><p>Malatya'da gayrimenkul alım, satım ve kiralama süreçlerinde yerel uzmanlıkla yanınızdayız.</p><a href="https://aday.remax.com.tr/qr?ref_office=XvHFRZ" target="_blank" rel="noopener">RE/MAX'te kariyer fırsatları <i class="ri-arrow-right-up-line"></i></a></div>
+            <div><h3>Keşfedin</h3><div class="footer-links"><a href="grid.html">Portföyler</a><a href="agents.html">Danışmanlarımız</a><a href="aboutus.html">Ofisimiz ve bölge rehberi</a><a href="#icerik">MyRE/MAX İçerik Merkezi</a></div></div>
+            <div><h3>İletişim</h3><div class="footer-links"><a href="mailto:info@remaxnexora.com.tr">info@remaxnexora.com.tr</a><a href="mailto:belma@remaxnexora.com">belma@remaxnexora.com</a><a href="contact.html">İletişim sayfası</a><span>Yeşilyurt, Malatya</span></div></div>
+        </div><div class="copyright">© <span id="year"></span> RE/MAX Nexora · Malatya / Yeşilyurt · Bu sitedeki portföy bilgileri demo amaçlıdır.</div></div>
+    </footer>
+    <script>
+        const menuToggle=document.querySelector('.menu-toggle'),navLinks=document.querySelector('.nav-links');
+        menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));});
+        navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}));
+        let listingAction='satilik';
+        document.querySelectorAll('.search-tabs a').forEach(tab=>tab.addEventListener('click',()=>{listingAction=tab.dataset.action;document.querySelectorAll('.search-tabs a').forEach(item=>item.classList.toggle('active',item===tab));}));
+        document.getElementById('property-search').addEventListener('submit',event=>{
+            event.preventDefault();
+            const location=document.getElementById('location').value,category=document.getElementById('category').value,range=document.getElementById('price').value;
+            const [min,max]=range?range.split('-').map(Number):[0,Infinity];
+            document.querySelectorAll('.listing').forEach(card=>{
+                const price=Number(card.dataset.price);
+                const matchesLocation=!location||location==='Yeşilyurt'||card.dataset.location.includes(location);
+                card.hidden=!matchesLocation||(category&&card.dataset.category!==category)||(price<min||price>max)||card.dataset.action!==listingAction;
+            });
+            document.getElementById('no-results').hidden=Boolean(document.querySelector('.listing:not([hidden])'));
+            document.getElementById('portfoyler').scrollIntoView({behavior:'smooth'});
+        });
+        document.getElementById('map-toggle').addEventListener('click',event=>{
+            const map=document.getElementById('map-preview'),open=map.classList.toggle('open');
+            event.currentTarget.setAttribute('aria-expanded',String(open));
+            event.currentTarget.innerHTML=open?'<i class="ri-list-check"></i> Listeye Dön':'<i class="ri-map-2-line"></i> Haritada Gör';
+        });
+        document.getElementById('year').textContent=new Date().getFullYear();
+    </script>
+</body>
+</html>
